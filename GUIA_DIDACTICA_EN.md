@@ -1,0 +1,64 @@
+# Didactic guide: ⚡ sc_tel: Premium Telegram Group Searcher in Terminal ⚡
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Goal
+
+Learn how to use `busq_grup_tel/bin/Activate.ps1` step by step, understand each option and verify the result.
+
+## Before you start
+
+An advanced interactive Python script for searching and validating Telegram groups, supergroups, and channels on any theme, using a hybrid strategy: Web Scraping/Dorking and Telegram Client API (Telethon).
+
+## Step 1. Prepare the environment
+
+```bash
+git clone https://github.com/BENDER35/sc_tel.git
+cd sc_tel
+chmod +x busq_grup_tel/bin/Activate.ps1
+```
+
+## Step 2. Test safely
+
+Run the help or dry-run mode first (if available) and read the output:
+
+```bash
+./busq_grup_tel/bin/Activate.ps1 --help
+```
+
+## Step 3. Run a real case
+
+```bash
+cd /home/bender/Descargas/sc_tel
+source busq_grup_tel/bin/activate
+pip install -r requirements.txt
+python cli.py "python programming"
+```
+
+## Step 4. Verify
+
+- Check the generated files and terminal output.
+- Run `git status` to confirm no unexpected changes.
+- If something fails, rerun with `--help` and review the requirements.
+
+## Exercises
+
+1. Run the script with each main option and note the differences.
+2. Change one parameter and explain how the result changes.
+3. Restore the initial state with `git checkout -- .`.
+
+## Troubleshooting
+
+| Symptom | Action |
+|---|---|
+| `Permission denied` | `chmod +x busq_grup_tel/bin/Activate.ps1` |
+| Missing Python module | `python3 -m pip install <module>` |
+| Mirror not syncing | Check `GITLAB_TOKEN` / `GH_TOKEN` secrets |
+
+## Glossary
+
+- **script**: file with instructions to automate a task.
+- **mirror**: identical copy of the repository on another platform.
+- **dry-run**: simulation that changes nothing.
+
+For more context: An advanced interactive Python script for searching and validating Telegram groups, supergroups, and channels on any theme, using a hybrid strategy: Web Scraping/Dorking and Telegram Client API (Telethon)..

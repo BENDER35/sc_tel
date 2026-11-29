@@ -1,0 +1,64 @@
+# Guía didáctica: ⚡ sc_tel: Premium Telegram Group Searcher in Terminal ⚡
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Objetivo
+
+Aprender a usar `busq_grup_tel/bin/Activate.ps1` paso a paso, entender qué hace cada opción y saber comprobar el resultado.
+
+## Antes de empezar
+
+An advanced interactive Python script for searching and validating Telegram groups, supergroups, and channels on any theme, using a hybrid strategy: Web Scraping/Dorking and Telegram Client API (Telethon).
+
+## Paso 1. Preparar el entorno
+
+```bash
+git clone https://github.com/BENDER35/sc_tel.git
+cd sc_tel
+chmod +x busq_grup_tel/bin/Activate.ps1
+```
+
+## Paso 2. Probar sin efectos
+
+Ejecuta primero el modo de ayuda o simulación (si existe) y lee la salida:
+
+```bash
+./busq_grup_tel/bin/Activate.ps1 --help
+```
+
+## Paso 3. Ejecutar un caso real
+
+```bash
+cd /home/bender/Descargas/sc_tel
+source busq_grup_tel/bin/activate
+pip install -r requirements.txt
+python cli.py "python programming"
+```
+
+## Paso 4. Verificar
+
+- Revisa los archivos generados y la salida por terminal.
+- Comprueba que no se han modificado archivos inesperados con `git status`.
+- Si algo falla, vuelve a ejecutar con `--help` y revisa los requisitos.
+
+## Ejercicios propuestos
+
+1. Ejecuta el script con cada opción principal y anota la diferencia.
+2. Cambia un parámetro y explica cómo cambia el resultado.
+3. Restaura el estado inicial con `git checkout -- .`.
+
+## Solución de problemas
+
+| Síntoma | Acción |
+|---|---|
+| `Permission denied` | `chmod +x busq_grup_tel/bin/Activate.ps1` |
+| Falta un módulo de Python | `python3 -m pip install <módulo>` |
+| El espejo no sincroniza | Comprueba los secretos `GITLAB_TOKEN` / `GH_TOKEN` |
+
+## Glosario
+
+- **script**: archivo con instrucciones para automatizar una tarea.
+- **espejo**: copia idéntica del repositorio en otra plataforma.
+- **dry-run**: simulación que no modifica nada.
+
+Para más contexto: An advanced interactive Python script for searching and validating Telegram groups, supergroups, and channels on any theme, using a hybrid strategy: Web Scraping/Dorking and Telegram Client API (Telethon)..

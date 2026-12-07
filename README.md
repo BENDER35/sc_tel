@@ -1,4 +1,9 @@
-# ⚡ sc_tel: Premium Telegram Group Searcher in Terminal ⚡
+# Mirror Status
+- GitHub: https://github.com/BENDER35/sc_tel
+- GitLab: https://gitlab.com/BENDER_5000/sc_tel
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 An advanced interactive Python script for searching and validating Telegram groups, supergroups, and channels on any theme, using a hybrid strategy: **Web Scraping/Dorking** and **Telegram Client API (Telethon)**.
 
